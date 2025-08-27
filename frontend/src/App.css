@@ -1,0 +1,116 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 720px;
+  margin: 3rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.navbar {
+  background-color: #1f2937;
+  color: white;
+  padding: 1rem 2rem;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  margin: -2rem;
+  margin-bottom: 2rem;
+}
+
+h1, h2 {
+  color: #1f2937;
+}
+
+p {
+  color: #4b5563;
+}
+
+form {
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.search-bar {
+  width: 50%;
+  transition: width 0.3s ease;
+  padding: 10px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.search-bar:focus {
+  width: 100%;
+  outline: none;
+  border-color: #3b82f6;
+}
+
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+button[type="submit"] {
+  background-color: #3b82f6;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #2563eb;
+}
+
+button.cancel {
+  background-color: #6b7280;
+  color: white;
+  margin-left: 0.5rem;
+}
+
+button.cancel:hover {
+  background-color: #4b5563;
+}
+
+.student-list {
+  list-style: none;
+  padding: 0;
+}
+
+.student-list li {
+  background: #f9fafb;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-info {
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+.student-actions button {
+  margin-left: 0.5rem;
+}

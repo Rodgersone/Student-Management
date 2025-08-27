@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Build folders
+/dist
+/build
+
+# OS files (optional, to clean Windows/macOS junk)
+.DS_Store
+Thumbs.db
